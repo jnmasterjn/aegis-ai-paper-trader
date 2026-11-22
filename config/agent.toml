@@ -1,0 +1,39 @@
+[agent]
+mode = "paper"
+base_currency = "USD"
+starting_cash = 100000.0
+
+# US-listed equities/ETFs only. No options, no shorting, no margin.
+allowlist = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "SPY", "QQQ"]
+
+max_open_positions = 5
+max_position_pct = 0.10
+max_order_pct = 0.05
+max_daily_loss_pct = 0.02
+max_trades_per_day = 5
+
+commission_per_order = 0.0
+slippage_bps = 5.0
+
+# Rules-based momentum strategy. These are risk parameters: changing them is a
+# deliberate strategy decision, not a way to force a trade through.
+[momentum]
+fast_window = 20
+slow_window = 50
+lookback = 20
+min_return_pct = 0.02
+max_extension_pct = 0.05
+single_day_crash_pct = 0.06
+market_kill_switch_pct = 0.04
+
+# AEGIS v1.1 book limits. These add a stricter long-only overlay and do not
+# loosen the legacy [agent] limits. Changing them is a risk decision.
+[aegis]
+max_positions = 3
+max_position_pct = 0.10
+max_gross_exposure_pct = 0.30
+risk_budget_pct = 0.005
+atr_stop_multiple = 2.0
+daily_loss_pct = 0.01
+drawdown_pct = 0.03
+max_trades_per_day = 5

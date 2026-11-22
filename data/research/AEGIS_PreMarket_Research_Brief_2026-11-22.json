@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "advisory_only": true,
+  "source_agent": "AEGIS Cloud Pre-Market Research Agent (AEGIS-PMR-2026-11-22-01)",
+  "generated_at": "2026-11-22T09:54:00Z",
+  "market_date": "2026-11-20",
+  "report_id": "AEGIS-PMR-2026-11-22-01",
+  "overall_risk": "HIGH",
+  "extraction_note": "Structured extraction from data/research/AEGIS_PreMarket_Research_Report_2026-11-22.md. Claims retain the report's publication timestamps; no price or news value was inferred.",
+  "candidates": [
+    {
+      "symbol": "NVDA",
+      "thesis": "Strong Q3 FY2027 results are offset by a leadership transition, an independent board investigation, and a press-reported SEC accounting inquiry. No long entry until the governance overhang is resolved.",
+      "claims": [
+        {
+          "claim_id": "NVDA-SEC-20261120",
+          "claim_type": "catalyst",
+          "direction": "BEARISH",
+          "material": true,
+          "statement": "Reuters reported that the SEC is examining potential accounting issues at NVIDIA; the report could not determine the inquiry's start date or exact scope, and no SEC or NVIDIA confirmation was located.",
+          "source": "Reuters, 'SEC's Nvidia probe is examining potential accounting issues, sources say', 2026-11-20; URL returned HTTP 401 and content was corroborated by Bloomberg/NBC summaries and Moomoo CLS",
+          "as_of": "2026-11-20T20:00:00Z"
+        },
+        {
+          "claim_id": "NVDA-CEO-20261112",
+          "claim_type": "risk",
+          "direction": "BEARISH",
+          "material": true,
+          "statement": "Jensen Huang resigned as NVIDIA president, CEO and director effective immediately; Colette Kress became interim CEO and a permanent CEO search is open.",
+          "source": "NVIDIA Newsroom, 'NVIDIA announces CEO transition', 2026-11-12, https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+          "as_of": "2026-11-12T17:00:00Z"
+        },
+        {
+          "claim_id": "NVDA-Q3-20261117",
+          "claim_type": "fundamental",
+          "direction": "BULLISH",
+          "material": true,
+          "statement": "Q3 FY2027 revenue was $115.8B, up 103% year over year; Data Center revenue was $107.6B; GAAP gross margin was 74.8%; GAAP EPS was $2.70; Q4 revenue guidance is $130.0B plus or minus 3% with no China Data Center compute assumed.",
+          "source": "NVIDIA Newsroom, 'NVIDIA Announces Financial Results for Third Quarter Fiscal 2027', 2026-11-17, https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+          "as_of": "2026-11-17T16:05:00-05:00"
+        },
+        {
+          "claim_id": "NVDA-BOARD-20261117",
+          "claim_type": "risk",
+          "direction": "BEARISH",
+          "material": true,
+          "statement": "NVIDIA's board established a National Security and Export Control Oversight Committee, and the Q3 release's forward-looking statements reference an ongoing investigation by an independent committee of the board.",
+          "source": "NVIDIA Newsroom, 'NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee', 2026-11-17, https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
+          "as_of": "2026-11-17T16:10:00-05:00"
+        },
+        {
+          "claim_id": "NVDA-PRICE-20261120",
+          "claim_type": "technical",
+          "direction": "BEARISH",
+          "material": false,
+          "statement": "NVDA closed at 125.53 on 2026-11-20, down 14.01%, with a session low of 124.50 and volume of 633.4M.",
+          "source": "Moomoo MCP read-only history snapshot, data/market/snapshot-2026-11-20.json, retrieved 2026-11-22T07:54:33Z",
+          "as_of": "2026-11-20T21:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "thesis": "A strong Q4 FY2026 print and defensive positioning are real, but the catalyst is outside the 72-hour window and the technical trend has cracked below SMA20.",
+      "claims": [
+        {
+          "claim_id": "AAPL-Q4-20261102",
+          "claim_type": "catalyst",
+          "direction": "BULLISH",
+          "material": true,
+          "statement": "Apple reported Q4 FY2026 revenue of $114.48B, up 12% year over year, EPS of $2.10, and gross margin of 47.9% including about one point from tariff refunds.",
+          "source": "Apple Newsroom, 'Apple reports fourth quarter results', 2026-11-02, https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+          "as_of": "2026-11-02T16:30:00-05:00"
+        },
+        {
+          "claim_id": "AAPL-GUIDANCE-20261102",
+          "claim_type": "fundamental",
+          "direction": "NEUTRAL",
+          "material": true,
+          "statement": "CNBC reported December-quarter revenue guidance of +7% to +10% and gross margin guidance of 45% to 46%, below the 46.3% margin consensus; the guidance was not located in Apple's press release.",
+          "source": "CNBC, 'Apple's stock drops on weak margin forecast in Ternus' first earnings report', 2026-11-02, https://www.cnbc.com/2026/11/02/apple-aapl-q4-2026-earnings-live-updates.html",
+          "as_of": "2026-11-02T20:50:00-05:00"
+        },
+        {
+          "claim_id": "AAPL-PRICE-20261120",
+          "claim_type": "technical",
+          "direction": "NEUTRAL",
+          "material": false,
+          "statement": "AAPL closed at 342.56 on 2026-11-20, down 1.90%, below its SMA20 and just above its SMA50.",
+          "source": "Moomoo MCP read-only history snapshot, data/market/snapshot-2026-11-20.json, retrieved 2026-11-22T07:54:33Z",
+          "as_of": "2026-11-20T21:00:00Z"
+        }
+      ]
+    }
+  ],
+  "rejections": [
+    {
+      "symbol": "AMD",
+      "reason": "Outside the configured allowlist; the Hunterbrook China-exposure allegations are unverified, AMD denied them, and the 2026-11-20 second leg has no confirmed catalyst",
+      "source": "config/agent.toml; CNBC 2026-11-19; AEGIS-PMR-2026-11-22-01 section 9.3"
+    },
+    {
+      "symbol": "SPY",
+      "reason": "Benchmark used only for market-regime assessment; no instrument-level long catalyst was verified",
+      "source": "AEGIS-PMR-2026-11-22-01 section 8"
+    },
+    {
+      "symbol": "QQQ",
+      "reason": "Benchmark used only for market-regime assessment; no instrument-level long catalyst was verified",
+      "source": "AEGIS-PMR-2026-11-22-01 section 8"
+    }
+  ]
+}

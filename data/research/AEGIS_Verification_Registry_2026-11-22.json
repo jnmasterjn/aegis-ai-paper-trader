@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "report_id": "AEGIS-PMR-2026-11-22-01",
+  "verified_at": "2026-11-22T10:05:00Z",
+  "verifier": "Local read-only AEGIS verification pass",
+  "policy": {
+    "accepted_catalyst_statuses": ["VERIFIED", "CORROBORATED"],
+    "long_gate": "A fresh eligible research candidate must also have at least one accepted bullish material claim, no accepted bearish material claim, no unresolved material claim, and no contradicted material claim.",
+    "unresolved_negative_claims_block": true
+  },
+  "claims": [
+    {
+      "claim_id": "NVDA-SEC-20261120",
+      "symbol": "NVDA",
+      "status": "REPORTED_UNCONFIRMED",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "Reuters reported that the SEC is examining potential accounting issues at NVIDIA; no SEC or NVIDIA confirmation was located.",
+      "evidence": [
+        "Reuters, 2026-11-20: SEC's Nvidia probe is examining potential accounting issues, sources say (two people briefed; HTTP 401 in this environment)",
+        "Bloomberg, 2026-11-20: Wall Street Regulator Probing Nvidia's Accounting, Report Says",
+        "NBC News, 2026-11-20: contemporaneous summary of the Reuters report",
+        "WSJ, 2026-11-17: report that the civil probe includes whether Nvidia misled investors",
+        "Moomoo CLS news summary, 2026-11-20"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "The existence of the press report is corroborated; the underlying SEC inquiry is not confirmed by the SEC or NVIDIA. Material unresolved bearish claim."
+    },
+    {
+      "claim_id": "NVDA-CEO-20261112",
+      "symbol": "NVDA",
+      "status": "VERIFIED",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "Jensen Huang resigned as NVIDIA president, CEO and director effective immediately; Colette Kress became interim CEO and the board opened a permanent CEO search.",
+      "evidence": [
+        "NVIDIA Newsroom, 2026-11-12: NVIDIA announces CEO transition, https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+        "NVIDIA Newsroom, 2026-11-17: Q3 FY2027 release identifies Colette Kress as interim CEO"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Primary company release verified on 2026-11-22. The 2026-11-13 resignation-date variant is contradicted by the primary release."
+    },
+    {
+      "claim_id": "NVDA-Q3-20261117",
+      "symbol": "NVDA",
+      "status": "VERIFIED",
+      "direction": "BULLISH",
+      "material": true,
+      "usable_as_catalyst": true,
+      "statement": "Q3 FY2027 revenue was $115.8B, up 103% year over year; Data Center revenue was $107.6B; GAAP gross margin was 74.8%; GAAP EPS was $2.70; Q4 revenue guidance is $130.0B plus or minus 3% with no China Data Center compute assumed.",
+      "evidence": [
+        "NVIDIA Newsroom, 2026-11-17: NVIDIA Announces Financial Results for Third Quarter Fiscal 2027, https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+        "CNBC, 2026-11-17: Nvidia Q3 fiscal 2027 earnings coverage"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Primary release fetched successfully on 2026-11-22. Bullish but offset by verified bearish governance claims and an unresolved material SEC report."
+    },
+    {
+      "claim_id": "NVDA-BOARD-20261117",
+      "symbol": "NVDA",
+      "status": "VERIFIED",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "NVIDIA's board established a National Security and Export Control Oversight Committee, and the Q3 release's forward-looking statements reference an ongoing investigation by an independent committee of the board.",
+      "evidence": [
+        "NVIDIA Newsroom, 2026-11-17: NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee, https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
+        "NVIDIA Newsroom, 2026-11-17: Q3 FY2027 release, forward-looking statements section"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "The committee and the board-investigation reference are company-authored facts. The release does not resolve the SEC report."
+    },
+    {
+      "claim_id": "NVDA-PRICE-20261120",
+      "symbol": "NVDA",
+      "status": "VERIFIED",
+      "direction": "BEARISH",
+      "material": false,
+      "usable_as_catalyst": false,
+      "statement": "NVDA closed at 125.53 on 2026-11-20, down 14.01%, with a session low of 124.50 and volume of 633.4M.",
+      "evidence": [
+        "Moomoo MCP quote_history_kline for US.NVDA, 2026-11-20 close 125.53, low 124.50, volume 633,418,432",
+        "Moomoo MCP snapshot data/market/snapshot-2026-11-20.json"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Price and volume verified against the read-only Moomoo daily bar. This is descriptive, not a catalyst."
+    },
+    {
+      "claim_id": "AAPL-Q4-20261102",
+      "symbol": "AAPL",
+      "status": "VERIFIED",
+      "direction": "BULLISH",
+      "material": true,
+      "usable_as_catalyst": true,
+      "statement": "Apple reported Q4 FY2026 revenue of $114.48B, up 12% year over year, EPS of $2.10, and gross margin of 47.9% including about one point from tariff refunds.",
+      "evidence": [
+        "Apple Newsroom, 2026-11-02: Apple reports fourth quarter results, https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
+        "CNBC, 2026-11-02: Apple Q4 2026 earnings live updates"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Primary company release verified. The catalyst is approximately 20 days old, outside the 72-hour research freshness window."
+    },
+    {
+      "claim_id": "AAPL-GUIDANCE-20261102",
+      "symbol": "AAPL",
+      "status": "SINGLE_SOURCE",
+      "direction": "NEUTRAL",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "CNBC reported December-quarter revenue guidance of +7% to +10% and gross margin guidance of 45% to 46%, below the 46.3% margin consensus; the guidance was not located in Apple's press release.",
+      "evidence": [
+        "CNBC, 2026-11-02: Apple's stock drops on weak margin forecast in Ternus' first earnings report",
+        "Apple Newsroom, 2026-11-02: fourth quarter results release; the guidance figures were not located in the release"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Single-outlet earnings-call coverage. Material and unresolved, so it cannot support a long entry."
+    },
+    {
+      "claim_id": "AAPL-PRICE-20261120",
+      "symbol": "AAPL",
+      "status": "VERIFIED",
+      "direction": "NEUTRAL",
+      "material": false,
+      "usable_as_catalyst": false,
+      "statement": "AAPL closed at 342.56 on 2026-11-20, down 1.90%, below its SMA20 and just above its SMA50.",
+      "evidence": [
+        "Moomoo MCP snapshot data/market/snapshot-2026-11-20.json"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Descriptive price check only."
+    },
+    {
+      "claim_id": "AMD-HUNTERBROOK-20261119",
+      "symbol": "AMD",
+      "status": "ALLEGED_UNVERIFIED",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "Hunterbrook Media published allegations that AMD's China-linked business and firmware practices may violate export controls; AMD denied the claims and CNBC did not independently verify them.",
+      "evidence": [
+        "CNBC, 2026-11-19: AMD dives on short seller report of alleged China exposure",
+        "FT, 2026-11-19: AMD shares fall after short seller report on China links",
+        "Hunterbrook disclosed a short position; AMD stated that the claims misrepresent its practices and that it complies with export controls"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Allegations remain unverified. AMD is also outside the configured allowlist."
+    },
+    {
+      "claim_id": "AMD-SECONDLEG-20261120",
+      "symbol": "AMD",
+      "status": "UNVERIFIABLE",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "AMD fell a further 13.25% on 2026-11-20, but no single confirmed catalyst for the second leg was identified.",
+      "evidence": [
+        "Moomoo MCP snapshot data/market/snapshot-2026-11-20.json: AMD close 424.39, down 13.25%",
+        "AEGIS report section 9.3: missing or undisclosed catalyst"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "The price move is verified; the cause is not. Treated as an information gap, not an explained catalyst."
+    },
+    {
+      "claim_id": "SPY-SELLOFF-20261120",
+      "symbol": "SPY",
+      "status": "VERIFIED",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "SPY closed at 689.81 on 2026-11-20, down 3.64%, below its 20-, 50- and 200-day averages.",
+      "evidence": [
+        "Moomoo MCP snapshot data/market/snapshot-2026-11-20.json",
+        "Yahoo Finance and CNBC closing quotes summarized in the cloud report"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Verified benchmark move. SPY is used as a regime proxy, not a long candidate."
+    },
+    {
+      "claim_id": "QQQ-SELLOFF-20261120",
+      "symbol": "QQQ",
+      "status": "VERIFIED",
+      "direction": "BEARISH",
+      "material": true,
+      "usable_as_catalyst": false,
+      "statement": "QQQ closed at 608.45 on 2026-11-20, down 5.67%, below its 20-, 50- and 200-day averages.",
+      "evidence": [
+        "Moomoo MCP snapshot data/market/snapshot-2026-11-20.json",
+        "Yahoo Finance and CNBC closing quotes summarized in the cloud report"
+      ],
+      "verifier_as_of": "2026-11-22T10:05:00Z",
+      "notes": "Verified benchmark move. QQQ is used as a regime proxy, not a long candidate."
+    }
+  ],
+  "contradictions": [
+    {
+      "topic": "Jensen Huang resignation date",
+      "status": "RESOLVED",
+      "resolution": "2026-11-12 adopted from the primary NVIDIA release; the 2026-11-13 aggregator variant is rejected.",
+      "sources": [
+        "NVIDIA Newsroom, 2026-11-12",
+        "CNBC and Al Jazeera live coverage, 2026-11-12"
+      ]
+    },
+    {
+      "topic": "Fed funds target range",
+      "status": "RESOLVED",
+      "resolution": "3.75%-4.00% adopted from the Federal Reserve statement; the 3.50%-3.75% commentary is stale.",
+      "sources": [
+        "Federal Reserve FOMC statement, 2026-10-28",
+        "Cloud report section 9.2"
+      ]
+    },
+    {
+      "topic": "Anthropic valuation at debut",
+      "status": "UNRESOLVED",
+      "resolution": "Reuters and The Guardian reported incompatible figures; neither is used as a catalyst.",
+      "sources": [
+        "Reuters, 2026-11-19",
+        "The Guardian, 2026-11-19"
+      ]
+    },
+    {
+      "topic": "Apple Greater China revenue",
+      "status": "UNRESOLVED",
+      "resolution": "CNBC reports +21% to $17.53B while a headline calls it a miss; the consensus figure was not retrieved. Not used as a verified catalyst.",
+      "sources": [
+        "CNBC, 2026-11-02",
+        "Cloud report section 9.2"
+      ]
+    },
+    {
+      "topic": "Apple December-quarter guidance",
+      "status": "UNRESOLVED",
+      "resolution": "Guidance figures are attributed to CNBC call coverage and were not located in Apple's press release. Treated as single-source.",
+      "sources": [
+        "CNBC, 2026-11-02",
+        "Apple Newsroom, 2026-11-02"
+      ]
+    },
+    {
+      "topic": "NVDA volume across feeds",
+      "status": "RESOLVED",
+      "resolution": "Yahoo, Nasdaq and CNBC report different absolute volumes consistent with tape differences; AEGIS uses relative volume ratios.",
+      "sources": [
+        "Yahoo Finance, Nasdaq, CNBC",
+        "Moomoo MCP snapshot"
+      ]
+    }
+  ]
+}

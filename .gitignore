@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Local runtime state — never publish
+.env
+.env.*
+.mcp.json
+data/sim_accounts.json
+data/paper_state.json
+data/*.json
+data/*.jsonl
+data/market/*
+!data/market/.gitkeep
+reports/
+*.log
+
+# Internal working notes (local paths, superseded counts)
+FINALIZATION_REPORT.md
+
+# Duplicate of data/research/AEGIS_PreMarket_Research_Report_2026-11-22.md
+/AEGIS_PreMarket_Research_Report_2026-11-22.md
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.streamlit/
+.DS_Store
