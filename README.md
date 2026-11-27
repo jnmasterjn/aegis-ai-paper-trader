@@ -3,6 +3,10 @@
 A research and paper-trading agent for US equities, built for the Moomoo × Qoder AI
 Paper Trading Agent Challenge.
 
+## Demo Video
+
+[Watch the AEGIS AI project demo on YouTube](https://www.youtube.com/watch?v=B-Fd5XHBtr0)
+
 > **Safety boundary:** this project never connects to a live brokerage account, never
 > requests the Moomoo `trade:write` OAuth scope, and never places real orders. All fills
 > are simulated locally. This is not financial advice.
